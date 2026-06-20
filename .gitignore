@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data files (exceed GitHub's 100 MB limit)
+Train/Train.csv
+TrainAndValid/TrainAndValid.csv
+TrainAndValid.csv
+Machine_Appendix.csv
+
+# Generated outputs
+bulldozer_predictions.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
