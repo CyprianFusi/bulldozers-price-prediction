@@ -80,7 +80,7 @@ bulldozers-price-prediction/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/<your-username>/bulldozers-price-prediction.git
+   git clone https://github.com/CyprianFusi/bulldozers-price-prediction.git
    cd bulldozers-price-prediction
    ```
 
